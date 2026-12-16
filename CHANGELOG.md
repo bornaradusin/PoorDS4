@@ -1,8 +1,15 @@
 # Changelog
 
-## Unreleased
+## 0.2.1-pc5.1 — community prerelease (16 December 2026)
 
 ### Fixed
+
+- Integrate jazscale’s nested-executable selector (upstream PR #50).
+- Preserve successful native connectionType metadata and synthesize type zero
+  for unusable metadata, following carnagexix/nba2k27-fix. Device class is at
+  offset 0x10, not the connectionType byte at 0x0a.
+- Add controller-connection regression coverage and focus-report guidance
+  (bobrass, upstream PR #51).
 
 - Hook the pad imports of executables linked above address zero, such as the
   Wine title shells of Playden and PC5 games, whose import slots lie outside the
