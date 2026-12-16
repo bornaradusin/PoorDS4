@@ -1,4 +1,12 @@
-# PoorDS4
+# PoorDS4 community fork
+
+This fork integrates reviewed compatibility fixes for PC5 and other homebrew.
+The original project is [ItsBlurf/PoorDS4](https://github.com/ItsBlurf/PoorDS4).
+See the [fork review](docs/FORK-REVIEW.md) for included changes and decisions.
+
+**0.2.1-pc5.1 is a prerelease for console testing.** Host checks cover the
+PC5 import layout, launcher handoff and controller connection metadata.
+PC5 gameplay and the separate `shared_object` report still need console validation.
 
 Wireless DualShock 4 compatibility for native PS5 games and homebrew.
 
@@ -6,7 +14,7 @@ PoorDS4 forwards a DS4 connected to the console through the controller APIs used
 by the running application. It runs in the background and follows application
 changes. Native DualSense controllers keep their own input path.
 
-[Download](https://github.com/ItsBlurf/PoorDS4/releases) ·
+[Download](https://github.com/bornaradusin/PoorDS4/releases) ·
 [Usage](docs/USAGE.md) · [Build](docs/BUILD.md) ·
 [Compatibility](docs/FIRMWARE_SUPPORT.md) ·
 [Report a bug](https://github.com/ItsBlurf/PoorDS4/issues)
@@ -78,7 +86,7 @@ See [NOTICE](NOTICE.md) for attribution. Licensed under [GPL-3.0-or-later](LICEN
 
 ## Donations & Support
 
-Donations help with development, additional controllers and testing equipment.
+The following donation links belong to the original PoorDS4 developer and are retained for attribution.
 
 - **PayPal:** [paypal.me/nblurf](https://paypal.me/nblurf)
 - **Bitcoin (BTC):** `1CW8JWSnWc5w7yKhYk7ixAFG487nU5Jrzc`
